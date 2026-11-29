@@ -113,10 +113,7 @@ motto: "Build. Break. Learn. Repeat."
 <img src="https://img.shields.io/badge/Codeforces-Competitive%20Programming-445F9D?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/800%2B-Problems%20Solved-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/1514-LeetCode%20Contest%20Rating-FFA116?style=for-the-badge"/>
+<br/>
 
 </div>
 
